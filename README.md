@@ -4,6 +4,10 @@ UAlbany LibraryDesk is an Equipment and Resource Management System designed for 
 
 This Project is a Full-stack web application, a complete production-ready solution with a modern frontend (HTML/CSS/JavaScript), backend API (Node.js/Express), and MySQL database. Features include NetID user authentication, staff profiles, equipment inventory tracking, multi-step preparation and sanitization workflows, checkouts, returns, borrower accountability, automated reporting, and real-time alerts.
 
+[Dynamic Webapp Deployed via Render](https://ualbanylibrarydesk.onrender.com/) 
+
+*Note: The Render deployment may take a few minutes to spin up the server and display the application.*
+
 ## Features & Interactivity
 
 The project interactivity includes:
@@ -554,7 +558,12 @@ See [`instructions/`](./instructions/) for the complete implementation sequence.
 
 ## Project Links
 
+- [Dynamic Webapp Deployed via Render](https://ualbanylibrarydesk.onrender.com/) 
+
+*Note: The Render deployment may take a few minutes to spin up the server and display the application.*
+
 - [GitHub Repository - Version Control & Collaboration](https://github.com/lindakovacs/UAlbanyLibraryDesk)
 - [Figma Prototype](https://www.figma.com/proto/hOLNuCHjmtsA7JDbaTkGuS/UAlbany-LibraryDesk?node-id=81-259&p=f&t=FXax9FUBmLrjkIsb-0&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=81%3A259)
 - [GitHub Pages – Static Website Deployment & Hosting](https://lindakovacs.github.io/UAlbany_LibraryDesk/)
 - [GitHub Repository - Version Control & Collaboration​ - Static Version](https://github.com/lindakovacs/UAlbany_LibraryDesk)
+- [YouTube Video - Project Presentation](https://youtu.be/S--JalaSM8Q)
